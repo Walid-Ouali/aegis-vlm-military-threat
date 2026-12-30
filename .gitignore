@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Environment & Local DB / Media
+.env
+data/*.db
+data/*.mp4
+data/*.avi
+data/*.mov
+data/*.mkv
+data/*.webm
+*.pt
+*.ts
+*.engine
+*.onnx
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+rapport/
+rapport-v2/
