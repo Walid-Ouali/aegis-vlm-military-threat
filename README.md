@@ -3,7 +3,7 @@
 **Institution:** École Marocaine des Sciences de l'Ingénieur (EMSI Orangers)  
 **Class:** 5IADO-G1 (2026–2027)  
 **Supervisor:** Mme. Kaoutar Karboub  
-**Team:** Walid Ouali & Pasri Mohamed Amine  
+**Team:** Walid Ouali & Lasri Mohamed Amine  
 
 ---
 
